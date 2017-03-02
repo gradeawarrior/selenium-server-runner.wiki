@@ -14,7 +14,7 @@ selenium-server 3.0.1   (/)             (X)             (/)
 selenium-server 3.1.0   (/)             (X)             (/)
 ======================  ==============  ==============  ===============
 
-***Legend:**
+**Legend:**
 - (/) - working
 - (x) - not working
-- <blank> - untested*
+- <blank> - untested
