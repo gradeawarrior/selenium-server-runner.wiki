@@ -10,7 +10,7 @@ Browser Support
 Selenium vs Browser     Firefox 46.0.1  Firefox 51.0.1  phantomJs 2.1.1
 ======================  ==============  ==============  ===============
 selenium-server 3.0.1   (/)             \(x)             (/)
-selenium-server 3.1.0   (/)             \(x)             (/)
+selenium-server 3.1.0   (/)             \(x)             \(x)
 ======================  ==============  ==============  ===============
 
 **Legend:** (/) == working - (x) == not working - <blank> == untested
