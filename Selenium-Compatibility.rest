@@ -1,7 +1,7 @@
 Description
 ===========
 
-One of the more reasons why I like to develop these projects is simply to ensure that information that should coalesce into a single truth does! A working product or feature means that all its dependencies happily come together. Working with Selenium is no exception, and this document hopes to at least start documenting on the areas that I've found working/broken with specific product combinations.
+One of the reasons why I like to develop these projects is simply to ensure that information that should coalesce into a single truth does! A working product or feature means that all its dependencies happily come together. Working with Selenium is no exception, and this document hopes to at least start documenting on the areas that I've found working/broken with specific product combinations.
 
 Browser Support
 ---------------
