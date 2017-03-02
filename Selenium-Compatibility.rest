@@ -7,16 +7,14 @@ Browser Support
 ---------------
 
 
-================  ============================================================
-List Type         Examples (syntax in the `text source <cheatsheet.txt>`_)
-================  ============================================================
-Bullet list       * items begin with "-", "+", or "*"
-Enumerated list   1. items use any variation of "1.", "A)", and "(i)"
-                  #. also auto-enumerated
-Definition list   Term is flush-left : optional classifier
-                      Definition is indented, no blank line between
-Field list        :field name: field body
-Option list       -o  at least 2 spaces between option & description
-================  ============================================================
+======================  ==============  ==============  ===============
+Selenium vs Browser     Firefox 46.0.1  Firefox 51.0.1  phantomJs 2.1.1
+======================  ==============  ==============  ===============
+selenium-server 3.0.1   (/)             (x)             (/)
+selenium-server 3.1.0   (/)             (x)             (/)
+======================  ==============  ==============  ===============
 
- 
+_**Legend:**
+- (/) - working
+- (x) - not working
+- <blank> - untested_
