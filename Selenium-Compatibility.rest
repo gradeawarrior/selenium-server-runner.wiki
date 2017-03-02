@@ -6,15 +6,14 @@ One of the more reasons why I like to develop these projects is simply to ensure
 Browser Support
 ---------------
 
-
 ======================  ==============  ==============  ===============
 Selenium vs Browser     Firefox 46.0.1  Firefox 51.0.1  phantomJs 2.1.1
 ======================  ==============  ==============  ===============
-selenium-server 3.0.1   (/)             (X)             (/)
-selenium-server 3.1.0   (/)             (X)             (/)
+selenium-server 3.0.1   (/)             \(X)             (/)
+selenium-server 3.1.0   (/)             \(X)             (/)
 ======================  ==============  ==============  ===============
 
 **Legend:**
-- (/) - working
-- (x) - not working
-- <blank> - untested
+* (/) - working
+* (x) - not working
+* <blank> - untested
