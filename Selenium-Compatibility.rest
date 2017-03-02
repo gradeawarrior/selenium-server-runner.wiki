@@ -1,0 +1,22 @@
+Description
+===========
+
+One of the more reasons why I like to develop these projects is simply to ensure that information that should coalesce into a single truth does! A working product or feature means that all its dependencies happily come together. Working with Selenium is no exception, and this document hopes to at least start documenting on the areas that I've found working/broken with specific product combinations.
+
+Browser Support
+---------------
+
+
+================  ============================================================
+List Type         Examples (syntax in the `text source <cheatsheet.txt>`_)
+================  ============================================================
+Bullet list       * items begin with "-", "+", or "*"
+Enumerated list   1. items use any variation of "1.", "A)", and "(i)"
+                  #. also auto-enumerated
+Definition list   Term is flush-left : optional classifier
+                      Definition is indented, no blank line between
+Field list        :field name: field body
+Option list       -o  at least 2 spaces between option & description
+================  ============================================================
+
+ 
